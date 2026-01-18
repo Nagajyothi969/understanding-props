@@ -1,0 +1,98 @@
+*{
+  margin-top: 0px;
+  padding-top: 0;
+  background-color: #bc3e68;
+  border-radius: 20px;
+}
+.App{
+  background-color: #0f0709;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  height: 33  vh;  
+  width: 250px;
+  padding: 10px;
+  margin: 0 auto;
+  border: 2px solid white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: column; 
+  margin-top: 10px;
+  /* padding-left: 20px; */
+}
+.App:hover{
+  background-color: #13d9e4;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  height: 40vh;  
+  width: 250px;
+  padding: 10px;
+  margin: 0 auto;
+  border: 2px solid rgb(22, 11, 11);
+  border-radius: 20px;
+  display: flex;
+  justify-content: column; 
+  margin-top: 10px;
+  /* padding-left: 20px; */
+  box-shadow: rgb(0, 255, 8) 2px 2px 20px;
+  z-index: 1;
+  rotate: 5deg;  
+}
+.App img{
+  height: 110px;
+  width: 110px;
+  object-fit: cover;
+  border-radius: 70%;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  margin-left: 70px;
+}
+ 
+.App p{
+  text-align: center;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+
+}
+.App h1{
+  text-align: center;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+  color: rgb(7, 2, 2);
+}
+.App button{
+  height: 35px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 75px;
+  background-color: white;
+  color: rgb(14, 6, 6);
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 8px;
+  top: 10px;
+}
+.App button:hover{
+  height: 35px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 75px;
+  background-color: rgb(52, 62, 181);
+  color: whitesmoke;
+  border-radius: 8px;
+  top: 10px;
+}
+.app-container{
+  display: flex;
+  align-items: start;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
